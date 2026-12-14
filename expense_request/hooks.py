@@ -5,7 +5,7 @@ from . import __version__ as app_version
 app_name = "expense_request"
 app_title = "Expense Request"
 app_publisher = "Bantoo"
-app_description = "ERPNext Expense Request"
+app_description = "ASAERP Expense Request"
 app_icon = "octicon octicon-file-directory"
 app_color = "grey"
 app_email = "hello@thebantoo.com"

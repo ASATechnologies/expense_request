@@ -4,7 +4,7 @@ authors = [
     { name = "Bantoo", email="hello@thebantoo.com"},
     { name = "ASA Technologies", email = "dev@asaerp.com"}
 ]
-description = "Simplifies Erpnext Expenses"
+description = "Simplifies ASAERP Expenses"
 requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]
